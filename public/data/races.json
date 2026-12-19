@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "generated_at": "2026-12-19T02:19:44.734059+09:00",
+  "generated_at": "2026-12-19T09:09:48.514040+09:00",
   "venues": [
     {
       "id": "02",
@@ -34737,16 +34737,16 @@
       "wind": {
         "speed": 0,
         "direction": "",
-        "wave": 0
+        "wave": 2
       },
-      "weather": "水面気象情報気温風速水温波高スタンド",
+      "weather": "水面気象情報　8:00現在気温8.0℃曇り風速2m水温10.0℃波高2cmスタンド",
       "air_temp": null,
-      "water_temp": 0.0,
+      "water_temp": 10.0,
       "races": [
         {
           "race_no": 1,
           "time": "08:51",
-          "status": "待機中",
+          "status": "進行中",
           "racers": [
             {
               "lane": 1,
@@ -35458,7 +35458,7 @@
             },
             {
               "lane": 5,
-              "name": "5410\n                            /B2今泉　　　澪愛知/愛知21歳/47.9kg",
+              "name": "5410\n                            /B2今泉　　　澪愛知/愛知21歳/48.1kg",
               "no": "5R",
               "rank": "B1",
               "branch": "",
@@ -35820,7 +35820,7 @@
           "racers": [
             {
               "lane": 1,
-              "name": "3740\n                            /A1大澤　　普司群馬/群馬52歳/54.3kg",
+              "name": "3740\n                            /A1大澤　　普司群馬/群馬52歳/54.4kg",
               "no": "10R",
               "rank": "B1",
               "branch": "",
@@ -35938,7 +35938,7 @@
             },
             {
               "lane": 2,
-              "name": "4906\n                            /A2鈴木　　雅希東京/神奈川31歳/52.0kg",
+              "name": "4906\n                            /A2鈴木　　雅希東京/神奈川31歳/52.1kg",
               "no": "6R",
               "rank": "B1",
               "branch": "",
@@ -36174,7 +36174,7 @@
             },
             {
               "lane": 3,
-              "name": "3989\n                            /B1熊本　　英一佐賀/佐賀48歳/59.0kg",
+              "name": "3989\n                            /B1熊本　　英一佐賀/佐賀48歳/59.1kg",
               "no": "",
               "rank": "B1",
               "branch": "",
@@ -36410,7 +36410,7 @@
             },
             {
               "lane": 4,
-              "name": "3202\n                            /B1三品　　隆浩東京/東京61歳/53.1kg",
+              "name": "3202\n                            /B1三品　　隆浩東京/東京61歳/53.6kg",
               "no": "9R",
               "rank": "B1",
               "branch": "",
@@ -36528,7 +36528,7 @@
             },
             {
               "lane": 5,
-              "name": "5461\n                            /B2板頭　　里緒三重/三重20歳/50.7kg",
+              "name": "5461\n                            /B2板頭　　里緒三重/三重20歳/50.9kg",
               "no": "7R",
               "rank": "B1",
               "branch": "",
@@ -37598,7 +37598,7 @@
             },
             {
               "lane": 4,
-              "name": "5258\n                            /B1仲本　　　舜福岡/沖縄21歳/52.7kg",
+              "name": "5258\n                            /B1仲本　　　舜福岡/沖縄21歳/53.0kg",
               "no": "11R",
               "rank": "B1",
               "branch": "",
@@ -37834,7 +37834,7 @@
             },
             {
               "lane": 5,
-              "name": "4339\n                            /B1平瀬　　城啓福井/富山42歳/53.5kg",
+              "name": "4339\n                            /B1平瀬　　城啓福井/富山42歳/53.4kg",
               "no": "8R",
               "rank": "B1",
               "branch": "",
@@ -37952,7 +37952,7 @@
             },
             {
               "lane": 6,
-              "name": "5354\n                            /B1渡邊　　雄斗三重/宮崎22歳/53.1kg",
+              "name": "5354\n                            /B1渡邊　　雄斗三重/宮崎22歳/52.0kg",
               "no": "7R",
               "rank": "B1",
               "branch": "",
@@ -38019,7 +38019,7 @@
           "racers": [
             {
               "lane": 1,
-              "name": "4934\n                            /A2佐々木　翔斗大阪/大阪30歳/53.4kg",
+              "name": "4934\n                            /A2佐々木　翔斗大阪/大阪30歳/53.3kg",
               "no": "",
               "rank": "B1",
               "branch": "",
@@ -38314,7 +38314,7 @@
             },
             {
               "lane": 3,
-              "name": "3508\n                            /A2久富　　政弘佐賀/佐賀55歳/53.7kg",
+              "name": "3508\n                            /A2久富　　政弘佐賀/佐賀55歳/53.9kg",
               "no": "9R",
               "rank": "B1",
               "branch": "",
@@ -38786,7 +38786,7 @@
             },
             {
               "lane": 5,
-              "name": "4587\n                            /A1木田　峰由季福井/石川36歳/52.4kg",
+              "name": "4587\n                            /A1木田　峰由季福井/石川36歳/52.7kg",
               "no": "10R",
               "rank": "B1",
               "branch": "",
@@ -39081,7 +39081,7 @@
             },
             {
               "lane": 6,
-              "name": "5261\n                            /B1岡　　　暢祐長崎/大分28歳/51.5kg",
+              "name": "5261\n                            /B1岡　　　暢祐長崎/大分28歳/52.1kg",
               "no": "",
               "rank": "B1",
               "branch": "",
@@ -39148,7 +39148,7 @@
           "racers": [
             {
               "lane": 1,
-              "name": "5341\n                            /B1山道　　諄也群馬/群馬25歳/54.5kg",
+              "name": "5341\n                            /B1山道　　諄也群馬/群馬25歳/54.4kg",
               "no": "9R",
               "rank": "B1",
               "branch": "",
@@ -39325,7 +39325,7 @@
             },
             {
               "lane": 2,
-              "name": "4140\n                            /A2梶野　　学志東京/東京46歳/53.3kg",
+              "name": "4140\n                            /A2梶野　　学志東京/東京46歳/53.2kg",
               "no": "10R",
               "rank": "B1",
               "branch": "",
@@ -39561,7 +39561,7 @@
             },
             {
               "lane": 3,
-              "name": "3568\n                            /B1木村　　光宏香川/香川55歳/54.1kg",
+              "name": "3568\n                            /B1木村　　光宏香川/香川55歳/53.8kg",
               "no": "",
               "rank": "B1",
               "branch": "",
@@ -39797,7 +39797,7 @@
             },
             {
               "lane": 5,
-              "name": "4011\n                            /A2堀之内紀代子岡山/岡山47歳/46.5kg",
+              "name": "4011\n                            /A2堀之内紀代子岡山/岡山47歳/47.0kg",
               "no": "9R",
               "rank": "B1",
               "branch": "",
@@ -40033,7 +40033,7 @@
             },
             {
               "lane": 6,
-              "name": "5410\n                            /B2今泉　　　澪愛知/愛知21歳/47.9kg",
+              "name": "5410\n                            /B2今泉　　　澪愛知/愛知21歳/48.1kg",
               "no": "1R",
               "rank": "B1",
               "branch": "",
@@ -40218,7 +40218,7 @@
           "racers": [
             {
               "lane": 1,
-              "name": "4202\n                            /B1浮田　　圭浩岡山/岡山44歳/53.4kg",
+              "name": "4202\n                            /B1浮田　　圭浩岡山/岡山44歳/53.5kg",
               "no": "10R",
               "rank": "B1",
               "branch": "",
@@ -40395,7 +40395,7 @@
             },
             {
               "lane": 2,
-              "name": "4637\n                            /A2中田　　友也埼玉/埼玉36歳/55.4kg",
+              "name": "4637\n                            /A2中田　　友也埼玉/埼玉36歳/55.6kg",
               "no": "11R",
               "rank": "B1",
               "branch": "",
@@ -40631,7 +40631,7 @@
             },
             {
               "lane": 3,
-              "name": "5382\n                            /B1山下　　心一福岡/福岡22歳/52.6kg",
+              "name": "5382\n                            /B1山下　　心一福岡/福岡22歳/53.0kg",
               "no": "",
               "rank": "B1",
               "branch": "",
@@ -41162,7 +41162,7 @@
             },
             {
               "lane": 5,
-              "name": "4906\n                            /A2鈴木　　雅希東京/神奈川31歳/52.0kg",
+              "name": "4906\n                            /A2鈴木　　雅希東京/神奈川31歳/52.1kg",
               "no": "2R",
               "rank": "B1",
               "branch": "",
@@ -41280,7 +41280,7 @@
             },
             {
               "lane": 6,
-              "name": "5198\n                            /B1奥村　明日香福岡/福岡25歳/47.0kg",
+              "name": "5198\n                            /B1奥村　明日香福岡/福岡25歳/46.5kg",
               "no": "",
               "rank": "B1",
               "branch": "",
@@ -41347,7 +41347,7 @@
           "racers": [
             {
               "lane": 1,
-              "name": "5354\n                            /B1渡邊　　雄斗三重/宮崎22歳/53.1kg",
+              "name": "5354\n                            /B1渡邊　　雄斗三重/宮崎22歳/52.0kg",
               "no": "3R",
               "rank": "B1",
               "branch": "",
@@ -41701,7 +41701,7 @@
             },
             {
               "lane": 2,
-              "name": "4053\n                            /A2芦澤　　　望東京/千葉48歳/54.4kg",
+              "name": "4053\n                            /A2芦澤　　　望東京/千葉48歳/55.1kg",
               "no": "11R",
               "rank": "B1",
               "branch": "",
@@ -42055,7 +42055,7 @@
             },
             {
               "lane": 4,
-              "name": "4289\n                            /A2落合　　直子大阪/大阪42歳/47.6kg",
+              "name": "4289\n                            /A2落合　　直子大阪/大阪42歳/47.2kg",
               "no": "",
               "rank": "B1",
               "branch": "",
@@ -42232,7 +42232,7 @@
             },
             {
               "lane": 5,
-              "name": "4831\n                            /A1羽野　　直也福岡/福岡31歳/53.0kg",
+              "name": "4831\n                            /A1羽野　　直也福岡/福岡31歳/53.1kg",
               "no": "11R",
               "rank": "B1",
               "branch": "",
@@ -42291,7 +42291,7 @@
             },
             {
               "lane": 6,
-              "name": "5461\n                            /B2板頭　　里緒三重/三重20歳/50.7kg",
+              "name": "5461\n                            /B2板頭　　里緒三重/三重20歳/50.9kg",
               "no": "2R",
               "rank": "B1",
               "branch": "",
@@ -42476,7 +42476,7 @@
           "racers": [
             {
               "lane": 1,
-              "name": "4339\n                            /B1平瀬　　城啓福井/富山42歳/53.5kg",
+              "name": "4339\n                            /B1平瀬　　城啓福井/富山42歳/53.4kg",
               "no": "3R",
               "rank": "B1",
               "branch": "",
@@ -42594,7 +42594,7 @@
             },
             {
               "lane": 2,
-              "name": "3939\n                            /B2渡辺　　真至愛知/愛知48歳/53.2kg",
+              "name": "3939\n                            /B2渡辺　　真至愛知/愛知48歳/53.1kg",
               "no": "",
               "rank": "B1",
               "branch": "",
@@ -42830,7 +42830,7 @@
             },
             {
               "lane": 3,
-              "name": "4105\n                            /B1松下　　直也兵庫/兵庫47歳/52.4kg",
+              "name": "4105\n                            /B1松下　　直也兵庫/兵庫47歳/52.3kg",
               "no": "",
               "rank": "B1",
               "branch": "",
@@ -43782,7 +43782,7 @@
             },
             {
               "lane": 2,
-              "name": "4011\n                            /A2堀之内紀代子岡山/岡山47歳/46.5kg",
+              "name": "4011\n                            /A2堀之内紀代子岡山/岡山47歳/47.0kg",
               "no": "5R",
               "rank": "B1",
               "branch": "",
@@ -43841,7 +43841,7 @@
             },
             {
               "lane": 3,
-              "name": "3202\n                            /B1三品　　隆浩東京/東京61歳/53.1kg",
+              "name": "3202\n                            /B1三品　　隆浩東京/東京61歳/53.6kg",
               "no": "2R",
               "rank": "B1",
               "branch": "",
@@ -44018,7 +44018,7 @@
             },
             {
               "lane": 4,
-              "name": "3508\n                            /A2久富　　政弘佐賀/佐賀55歳/53.7kg",
+              "name": "3508\n                            /A2久富　　政弘佐賀/佐賀55歳/53.9kg",
               "no": "4R",
               "rank": "B1",
               "branch": "",
@@ -44549,7 +44549,7 @@
             },
             {
               "lane": 6,
-              "name": "5341\n                            /B1山道　　諄也群馬/群馬25歳/54.5kg",
+              "name": "5341\n                            /B1山道　　諄也群馬/群馬25歳/54.4kg",
               "no": "5R",
               "rank": "B1",
               "branch": "",
@@ -44734,7 +44734,7 @@
           "racers": [
             {
               "lane": 1,
-              "name": "4587\n                            /A1木田　峰由季福井/石川36歳/52.4kg",
+              "name": "4587\n                            /A1木田　峰由季福井/石川36歳/52.7kg",
               "no": "4R",
               "rank": "B1",
               "branch": "",
@@ -45088,7 +45088,7 @@
             },
             {
               "lane": 3,
-              "name": "3740\n                            /A1大澤　　普司群馬/群馬52歳/54.3kg",
+              "name": "3740\n                            /A1大澤　　普司群馬/群馬52歳/54.4kg",
               "no": "2R",
               "rank": "B1",
               "branch": "",
@@ -45442,7 +45442,7 @@
             },
             {
               "lane": 4,
-              "name": "4140\n                            /A2梶野　　学志東京/東京46歳/53.3kg",
+              "name": "4140\n                            /A2梶野　　学志東京/東京46歳/53.2kg",
               "no": "5R",
               "rank": "B1",
               "branch": "",
@@ -45619,7 +45619,7 @@
             },
             {
               "lane": 5,
-              "name": "4202\n                            /B1浮田　　圭浩岡山/岡山44歳/53.4kg",
+              "name": "4202\n                            /B1浮田　　圭浩岡山/岡山44歳/53.5kg",
               "no": "6R",
               "rank": "B1",
               "branch": "",
@@ -45804,7 +45804,7 @@
           "racers": [
             {
               "lane": 1,
-              "name": "4831\n                            /A1羽野　　直也福岡/福岡31歳/53.0kg",
+              "name": "4831\n                            /A1羽野　　直也福岡/福岡31歳/53.1kg",
               "no": "7R",
               "rank": "B1",
               "branch": "",
@@ -46276,7 +46276,7 @@
             },
             {
               "lane": 2,
-              "name": "5258\n                            /B1仲本　　　舜福岡/沖縄21歳/52.7kg",
+              "name": "5258\n                            /B1仲本　　　舜福岡/沖縄21歳/53.0kg",
               "no": "3R",
               "rank": "B1",
               "branch": "",
@@ -46748,7 +46748,7 @@
             },
             {
               "lane": 5,
-              "name": "4053\n                            /A2芦澤　　　望東京/千葉48歳/54.4kg",
+              "name": "4053\n                            /A2芦澤　　　望東京/千葉48歳/55.1kg",
               "no": "7R",
               "rank": "B1",
               "branch": "",
@@ -46807,7 +46807,7 @@
             },
             {
               "lane": 6,
-              "name": "4637\n                            /A2中田　　友也埼玉/埼玉36歳/55.4kg",
+              "name": "4637\n                            /A2中田　　友也埼玉/埼玉36歳/55.6kg",
               "no": "6R",
               "rank": "B1",
               "branch": "",
@@ -47523,7 +47523,7 @@
             },
             {
               "lane": 3,
-              "name": "3946\n                            /A1赤岩　　善生愛知/愛知50歳/54.6kg",
+              "name": "3946\n                            /A1赤岩　　善生愛知/愛知50歳/54.4kg",
               "no": "",
               "rank": "B1",
               "branch": "",
@@ -47700,7 +47700,7 @@
             },
             {
               "lane": 4,
-              "name": "4230\n                            /A2濱崎　　直矢埼玉/埼玉43歳/54.2kg",
+              "name": "4230\n                            /A2濱崎　　直矢埼玉/埼玉43歳/54.3kg",
               "no": "",
               "rank": "B1",
               "branch": "",
@@ -47936,7 +47936,7 @@
             },
             {
               "lane": 6,
-              "name": "4352\n                            /A1下條　雄太郎長崎/長崎40歳/52.3kg",
+              "name": "4352\n                            /A1下條　雄太郎長崎/長崎40歳/52.1kg",
               "no": "",
               "rank": "B1",
               "branch": "",
@@ -61094,1094 +61094,31 @@
       "id": "14",
       "name": "鳴門",
       "status": "開催中",
-      "current_race": 1,
+      "current_race": 2,
       "wind": {
         "speed": 0,
         "direction": "",
-        "wave": 0
+        "wave": 2
       },
-      "weather": "水面気象情報気温風速水温波高スタンド",
+      "weather": "水面気象情報　1R時点気温12.0℃曇り風速2m水温15.0℃波高2cmスタンド",
       "air_temp": null,
-      "water_temp": 0.0,
+      "water_temp": 15.0,
       "races": [
         {
           "race_no": 1,
           "time": "08:35",
-          "status": "待機中",
-          "racers": [
-            {
-              "lane": 1,
-              "name": "4167\n                            /B1片岡　　秀樹徳島/徳島44歳/54.7kg",
-              "no": "",
-              "rank": "B1",
-              "branch": "",
-              "motor_no": 0,
-              "motor_2rate": 0.0,
-              "boat_no": 1,
-              "boat_2rate": 5.0,
-              "course_stats": {
-                "1": 0.0,
-                "2": 0.0,
-                "3": 0.0,
-                "4": 0.0,
-                "5": 0.0,
-                "6": 0.0
-              },
-              "course_detail": {
-                "1": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "2": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "3": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "4": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "5": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "6": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                }
-              },
-              "st_avg": 0.18,
-              "tenji_time": null,
-              "tenji_st": null,
-              "recent_results": [],
-              "style": "差し",
-              "local_rate": 0.0,
-              "flying": 0,
-              "mae_zuke": false
-            },
-            {
-              "lane": 1,
-              "name": "5",
-              "no": "",
-              "rank": "B1",
-              "branch": "",
-              "motor_no": 0,
-              "motor_2rate": 0.0,
-              "boat_no": 0,
-              "boat_2rate": 0.0,
-              "course_stats": {
-                "1": 0.0,
-                "2": 0.0,
-                "3": 0.0,
-                "4": 0.0,
-                "5": 0.0,
-                "6": 0.0
-              },
-              "course_detail": {
-                "1": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "2": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "3": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "4": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "5": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "6": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                }
-              },
-              "st_avg": 0.18,
-              "tenji_time": null,
-              "tenji_st": null,
-              "recent_results": [],
-              "style": "差し",
-              "local_rate": 0.0,
-              "flying": 0,
-              "mae_zuke": false
-            },
-            {
-              "lane": 1,
-              "name": "２",
-              "no": "",
-              "rank": "B1",
-              "branch": "",
-              "motor_no": 0,
-              "motor_2rate": 0.0,
-              "boat_no": 0,
-              "boat_2rate": 0.0,
-              "course_stats": {
-                "1": 0.0,
-                "2": 0.0,
-                "3": 0.0,
-                "4": 0.0,
-                "5": 0.0,
-                "6": 0.0
-              },
-              "course_detail": {
-                "1": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "2": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "3": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "4": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "5": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "6": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                }
-              },
-              "st_avg": 0.18,
-              "tenji_time": null,
-              "tenji_st": null,
-              "recent_results": [],
-              "style": "差し",
-              "local_rate": 0.0,
-              "flying": 0,
-              "mae_zuke": false
-            },
-            {
-              "lane": 2,
-              "name": "4129\n                            /B1宇野　　博之愛知/愛知46歳/54.7kg",
-              "no": "9R",
-              "rank": "B1",
-              "branch": "",
-              "motor_no": 0,
-              "motor_2rate": 0.0,
-              "boat_no": 2,
-              "boat_2rate": 3.0,
-              "course_stats": {
-                "1": 0.0,
-                "2": 0.0,
-                "3": 0.0,
-                "4": 0.0,
-                "5": 0.0,
-                "6": 0.0
-              },
-              "course_detail": {
-                "1": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "2": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "3": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "4": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "5": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "6": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                }
-              },
-              "st_avg": 0.18,
-              "tenji_time": null,
-              "tenji_st": null,
-              "recent_results": [],
-              "style": "差し",
-              "local_rate": 0.0,
-              "flying": 0,
-              "mae_zuke": false
-            },
-            {
-              "lane": 2,
-              "name": "３",
-              "no": "",
-              "rank": "B1",
-              "branch": "",
-              "motor_no": 0,
-              "motor_2rate": 0.0,
-              "boat_no": 0,
-              "boat_2rate": 0.0,
-              "course_stats": {
-                "1": 0.0,
-                "2": 0.0,
-                "3": 0.0,
-                "4": 0.0,
-                "5": 0.0,
-                "6": 0.0
-              },
-              "course_detail": {
-                "1": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "2": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "3": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "4": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "5": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "6": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                }
-              },
-              "st_avg": 0.18,
-              "tenji_time": null,
-              "tenji_st": null,
-              "recent_results": [],
-              "style": "差し",
-              "local_rate": 0.0,
-              "flying": 0,
-              "mae_zuke": false
-            },
-            {
-              "lane": 2,
-              "name": "１",
-              "no": "",
-              "rank": "B1",
-              "branch": "",
-              "motor_no": 0,
-              "motor_2rate": 0.0,
-              "boat_no": 0,
-              "boat_2rate": 0.0,
-              "course_stats": {
-                "1": 0.0,
-                "2": 0.0,
-                "3": 0.0,
-                "4": 0.0,
-                "5": 0.0,
-                "6": 0.0
-              },
-              "course_detail": {
-                "1": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "2": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "3": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "4": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "5": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "6": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                }
-              },
-              "st_avg": 0.18,
-              "tenji_time": null,
-              "tenji_st": null,
-              "recent_results": [],
-              "style": "差し",
-              "local_rate": 0.0,
-              "flying": 0,
-              "mae_zuke": false
-            },
-            {
-              "lane": 3,
-              "name": "２",
-              "no": "",
-              "rank": "B1",
-              "branch": "",
-              "motor_no": 0,
-              "motor_2rate": 0.0,
-              "boat_no": 0,
-              "boat_2rate": 0.0,
-              "course_stats": {
-                "1": 0.0,
-                "2": 0.0,
-                "3": 0.0,
-                "4": 0.0,
-                "5": 0.0,
-                "6": 0.0
-              },
-              "course_detail": {
-                "1": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "2": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "3": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "4": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "5": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "6": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                }
-              },
-              "st_avg": 0.18,
-              "tenji_time": null,
-              "tenji_st": null,
-              "recent_results": [],
-              "style": "差し",
-              "local_rate": 0.0,
-              "flying": 0,
-              "mae_zuke": false
-            },
-            {
-              "lane": 3,
-              "name": "5374\n                            /B1木山　　大聖岡山/岡山23歳/49.5kg",
-              "no": "",
-              "rank": "B1",
-              "branch": "",
-              "motor_no": 0,
-              "motor_2rate": 0.0,
-              "boat_no": 3,
-              "boat_2rate": 3.0,
-              "course_stats": {
-                "1": 0.0,
-                "2": 0.0,
-                "3": 0.0,
-                "4": 0.0,
-                "5": 0.0,
-                "6": 0.0
-              },
-              "course_detail": {
-                "1": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "2": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "3": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "4": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "5": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "6": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                }
-              },
-              "st_avg": 0.18,
-              "tenji_time": null,
-              "tenji_st": null,
-              "recent_results": [],
-              "style": "差し",
-              "local_rate": 0.0,
-              "flying": 0,
-              "mae_zuke": false
-            },
-            {
-              "lane": 3,
-              "name": ".16",
-              "no": "",
-              "rank": "B1",
-              "branch": "",
-              "motor_no": 0,
-              "motor_2rate": 0.0,
-              "boat_no": 0,
-              "boat_2rate": 0.0,
-              "course_stats": {
-                "1": 0.0,
-                "2": 0.0,
-                "3": 0.0,
-                "4": 0.0,
-                "5": 0.0,
-                "6": 0.0
-              },
-              "course_detail": {
-                "1": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "2": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "3": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "4": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "5": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "6": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                }
-              },
-              "st_avg": 0.18,
-              "tenji_time": null,
-              "tenji_st": null,
-              "recent_results": [],
-              "style": "差し",
-              "local_rate": 0.0,
-              "flying": 0,
-              "mae_zuke": false
-            },
-            {
-              "lane": 3,
-              "name": "4",
-              "no": "",
-              "rank": "B1",
-              "branch": "",
-              "motor_no": 0,
-              "motor_2rate": 0.0,
-              "boat_no": 0,
-              "boat_2rate": 0.0,
-              "course_stats": {
-                "1": 0.0,
-                "2": 0.0,
-                "3": 0.0,
-                "4": 0.0,
-                "5": 0.0,
-                "6": 0.0
-              },
-              "course_detail": {
-                "1": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "2": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "3": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "4": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "5": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "6": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                }
-              },
-              "st_avg": 0.18,
-              "tenji_time": null,
-              "tenji_st": null,
-              "recent_results": [],
-              "style": "差し",
-              "local_rate": 0.0,
-              "flying": 0,
-              "mae_zuke": false
-            },
-            {
-              "lane": 4,
-              "name": "5",
-              "no": "",
-              "rank": "B1",
-              "branch": "",
-              "motor_no": 0,
-              "motor_2rate": 0.0,
-              "boat_no": 0,
-              "boat_2rate": 0.0,
-              "course_stats": {
-                "1": 0.0,
-                "2": 0.0,
-                "3": 0.0,
-                "4": 0.0,
-                "5": 0.0,
-                "6": 0.0
-              },
-              "course_detail": {
-                "1": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "2": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "3": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "4": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "5": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "6": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                }
-              },
-              "st_avg": 0.18,
-              "tenji_time": null,
-              "tenji_st": null,
-              "recent_results": [],
-              "style": "差し",
-              "local_rate": 0.0,
-              "flying": 0,
-              "mae_zuke": false
-            },
-            {
-              "lane": 4,
-              "name": "5470\n                            /B2坂口　　諒宗兵庫/兵庫18歳/52.4kg",
-              "no": "5R",
-              "rank": "B1",
-              "branch": "",
-              "motor_no": 0,
-              "motor_2rate": 0.0,
-              "boat_no": 4,
-              "boat_2rate": 7.0,
-              "course_stats": {
-                "1": 0.0,
-                "2": 0.0,
-                "3": 0.0,
-                "4": 0.0,
-                "5": 0.0,
-                "6": 0.0
-              },
-              "course_detail": {
-                "1": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "2": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "3": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "4": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "5": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "6": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                }
-              },
-              "st_avg": 0.18,
-              "tenji_time": null,
-              "tenji_st": null,
-              "recent_results": [],
-              "style": "差し",
-              "local_rate": 0.0,
-              "flying": 0,
-              "mae_zuke": false
-            },
-            {
-              "lane": 4,
-              "name": "1",
-              "no": "",
-              "rank": "B1",
-              "branch": "",
-              "motor_no": 0,
-              "motor_2rate": 0.0,
-              "boat_no": 0,
-              "boat_2rate": 0.0,
-              "course_stats": {
-                "1": 0.0,
-                "2": 0.0,
-                "3": 0.0,
-                "4": 0.0,
-                "5": 0.0,
-                "6": 0.0
-              },
-              "course_detail": {
-                "1": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "2": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "3": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "4": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "5": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "6": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                }
-              },
-              "st_avg": 0.18,
-              "tenji_time": null,
-              "tenji_st": null,
-              "recent_results": [],
-              "style": "差し",
-              "local_rate": 0.0,
-              "flying": 0,
-              "mae_zuke": false
-            },
-            {
-              "lane": 5,
-              "name": "６",
-              "no": "",
-              "rank": "B1",
-              "branch": "",
-              "motor_no": 0,
-              "motor_2rate": 0.0,
-              "boat_no": 0,
-              "boat_2rate": 0.0,
-              "course_stats": {
-                "1": 0.0,
-                "2": 0.0,
-                "3": 0.0,
-                "4": 0.0,
-                "5": 0.0,
-                "6": 0.0
-              },
-              "course_detail": {
-                "1": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "2": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "3": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "4": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "5": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "6": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                }
-              },
-              "st_avg": 0.18,
-              "tenji_time": null,
-              "tenji_st": null,
-              "recent_results": [],
-              "style": "差し",
-              "local_rate": 0.0,
-              "flying": 0,
-              "mae_zuke": false
-            },
-            {
-              "lane": 5,
-              "name": "4504\n                            /A1前田　　将太福岡/福岡38歳/52.4kg",
-              "no": "11R",
-              "rank": "B1",
-              "branch": "",
-              "motor_no": 0,
-              "motor_2rate": 0.0,
-              "boat_no": 5,
-              "boat_2rate": 7.0,
-              "course_stats": {
-                "1": 0.0,
-                "2": 0.0,
-                "3": 0.0,
-                "4": 0.0,
-                "5": 0.0,
-                "6": 0.0
-              },
-              "course_detail": {
-                "1": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "2": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "3": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "4": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "5": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "6": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                }
-              },
-              "st_avg": 0.18,
-              "tenji_time": null,
-              "tenji_st": null,
-              "recent_results": [],
-              "style": "差し",
-              "local_rate": 0.0,
-              "flying": 0,
-              "mae_zuke": false
-            },
-            {
-              "lane": 6,
-              "name": "5",
-              "no": "",
-              "rank": "B1",
-              "branch": "",
-              "motor_no": 0,
-              "motor_2rate": 0.0,
-              "boat_no": 0,
-              "boat_2rate": 0.0,
-              "course_stats": {
-                "1": 0.0,
-                "2": 0.0,
-                "3": 0.0,
-                "4": 0.0,
-                "5": 0.0,
-                "6": 0.0
-              },
-              "course_detail": {
-                "1": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "2": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "3": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "4": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "5": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "6": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                }
-              },
-              "st_avg": 0.18,
-              "tenji_time": null,
-              "tenji_st": null,
-              "recent_results": [],
-              "style": "差し",
-              "local_rate": 0.0,
-              "flying": 0,
-              "mae_zuke": false
-            },
-            {
-              "lane": 6,
-              "name": "6",
-              "no": "",
-              "rank": "B1",
-              "branch": "",
-              "motor_no": 0,
-              "motor_2rate": 0.0,
-              "boat_no": 0,
-              "boat_2rate": 0.0,
-              "course_stats": {
-                "1": 0.0,
-                "2": 0.0,
-                "3": 0.0,
-                "4": 0.0,
-                "5": 0.0,
-                "6": 0.0
-              },
-              "course_detail": {
-                "1": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "2": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "3": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "4": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "5": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "6": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                }
-              },
-              "st_avg": 0.18,
-              "tenji_time": null,
-              "tenji_st": null,
-              "recent_results": [],
-              "style": "差し",
-              "local_rate": 0.0,
-              "flying": 0,
-              "mae_zuke": false
-            },
-            {
-              "lane": 6,
-              "name": "4463\n                            /A2三苫　　晃幸福岡/福岡40歳/52.6kg",
-              "no": "9R",
-              "rank": "B1",
-              "branch": "",
-              "motor_no": 0,
-              "motor_2rate": 0.0,
-              "boat_no": 6,
-              "boat_2rate": 3.0,
-              "course_stats": {
-                "1": 0.0,
-                "2": 0.0,
-                "3": 0.0,
-                "4": 0.0,
-                "5": 0.0,
-                "6": 0.0
-              },
-              "course_detail": {
-                "1": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "2": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "3": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "4": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "5": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                },
-                "6": {
-                  "win": 0.0,
-                  "place2": 0.0,
-                  "place3": 0.0
-                }
-              },
-              "st_avg": 0.18,
-              "tenji_time": null,
-              "tenji_st": null,
-              "recent_results": [],
-              "style": "差し",
-              "local_rate": 0.0,
-              "flying": 0,
-              "mae_zuke": false
-            }
-          ],
+          "status": "進行中",
+          "racers": [],
           "result": null
         },
         {
           "race_no": 2,
           "time": "09:01",
-          "status": "待機中",
+          "status": "進行中",
           "racers": [
             {
               "lane": 1,
-              "name": "3518\n                            /B1倉田　　郁美静岡/愛知58歳/48.6kg",
+              "name": "3518\n                            /B1倉田　　郁美静岡/愛知58歳/48.4kg",
               "no": "10R",
               "rank": "B1",
               "branch": "",
@@ -63125,7 +62062,7 @@
             },
             {
               "lane": 6,
-              "name": "4478\n                            /A1櫻本　あゆみ群馬/栃木38歳/48.7kg",
+              "name": "4478\n                            /A1櫻本　あゆみ群馬/栃木38歳/49.1kg",
               "no": "10R",
               "rank": "B1",
               "branch": "",
@@ -63192,7 +62129,7 @@
           "racers": [
             {
               "lane": 1,
-              "name": "4607\n                            /A2鶴田　　勇雄福岡/福岡37歳/52.3kg",
+              "name": "4607\n                            /A2鶴田　　勇雄福岡/福岡37歳/52.1kg",
               "no": "9R",
               "rank": "B1",
               "branch": "",
@@ -63369,7 +62306,7 @@
             },
             {
               "lane": 2,
-              "name": "5333\n                            /B2山下　　智己兵庫/兵庫22歳/50.0kg",
+              "name": "5333\n                            /B2山下　　智己兵庫/兵庫22歳/50.5kg",
               "no": "",
               "rank": "B1",
               "branch": "",
@@ -63782,7 +62719,7 @@
             },
             {
               "lane": 4,
-              "name": "5421\n                            /B2原田　　朱理兵庫/大阪25歳/52.5kg",
+              "name": "5421\n                            /B2原田　　朱理兵庫/大阪25歳/52.0kg",
               "no": "",
               "rank": "B1",
               "branch": "",
@@ -64195,7 +63132,7 @@
             },
             {
               "lane": 6,
-              "name": "3556\n                            /A1田中　信一郎大阪/大阪54歳/53.5kg",
+              "name": "3556\n                            /A1田中　信一郎大阪/大阪54歳/54.0kg",
               "no": "9R",
               "rank": "B1",
               "branch": "",
@@ -64262,7 +63199,7 @@
           "racers": [
             {
               "lane": 1,
-              "name": "5146\n                            /A2野田　　彩加山口/山口23歳/50.2kg",
+              "name": "5146\n                            /A2野田　　彩加山口/山口23歳/50.3kg",
               "no": "12R",
               "rank": "B1",
               "branch": "",
@@ -64852,7 +63789,7 @@
             },
             {
               "lane": 3,
-              "name": "5164\n                            /B2森田　　梨湖福岡/福岡27歳/47.8kg",
+              "name": "5164\n                            /B2森田　　梨湖福岡/福岡27歳/48.0kg",
               "no": "",
               "rank": "B1",
               "branch": "",
@@ -64970,7 +63907,7 @@
             },
             {
               "lane": 4,
-              "name": "3474\n                            /B1松瀬　　弘美静岡/静岡56歳/46.5kg",
+              "name": "3474\n                            /B1松瀬　　弘美静岡/静岡56歳/46.0kg",
               "no": "",
               "rank": "B1",
               "branch": "",
@@ -65088,7 +64025,7 @@
             },
             {
               "lane": 5,
-              "name": "3900\n                            /A2香川　　素子滋賀/大阪49歳/47.0kg",
+              "name": "3900\n                            /A2香川　　素子滋賀/大阪49歳/47.3kg",
               "no": "10R",
               "rank": "B1",
               "branch": "",
@@ -65332,7 +64269,7 @@
           "racers": [
             {
               "lane": 1,
-              "name": "4728\n                            /B1山口　　　亮東京/神奈川39歳/52.9kg",
+              "name": "4728\n                            /B1山口　　　亮東京/神奈川39歳/53.3kg",
               "no": "11R",
               "rank": "B1",
               "branch": "",
@@ -65568,7 +64505,7 @@
             },
             {
               "lane": 2,
-              "name": "5236\n                            /B1小宮　　涼雅広島/岡山27歳/51.5kg",
+              "name": "5236\n                            /B1小宮　　涼雅広島/岡山27歳/52.0kg",
               "no": "",
               "rank": "B1",
               "branch": "",
@@ -65804,7 +64741,7 @@
             },
             {
               "lane": 4,
-              "name": "4594\n                            /B1谷川　　祐一滋賀/滋賀45歳/52.3kg",
+              "name": "4594\n                            /B1谷川　　祐一滋賀/滋賀45歳/52.1kg",
               "no": "9R",
               "rank": "B1",
               "branch": "",
@@ -66099,7 +65036,7 @@
             },
             {
               "lane": 5,
-              "name": "5470\n                            /B2坂口　　諒宗兵庫/兵庫18歳/52.4kg",
+              "name": "5470\n                            /B2坂口　　諒宗兵庫/兵庫18歳/53.0kg",
               "no": "1R",
               "rank": "B1",
               "branch": "",
@@ -66394,7 +65331,7 @@
             },
             {
               "lane": 6,
-              "name": "4415\n                            /A1下出　　卓矢福井/石川40歳/53.6kg",
+              "name": "4415\n                            /A1下出　　卓矢福井/石川40歳/53.7kg",
               "no": "11R",
               "rank": "B1",
               "branch": "",
@@ -66579,7 +65516,7 @@
             },
             {
               "lane": 2,
-              "name": "4400\n                            /B1加藤　　奈月福井/福井38歳/50.5kg",
+              "name": "4400\n                            /B1加藤　　奈月福井/福井38歳/51.0kg",
               "no": "12R",
               "rank": "B1",
               "branch": "",
@@ -67287,7 +66224,7 @@
             },
             {
               "lane": 5,
-              "name": "4313\n                            /A2西村　美智子香川/香川42歳/49.0kg",
+              "name": "4313\n                            /A2西村　美智子香川/香川42歳/48.8kg",
               "no": "12R",
               "rank": "B1",
               "branch": "",
@@ -67531,7 +66468,7 @@
           "racers": [
             {
               "lane": 1,
-              "name": "5249\n                            /B1三木　　晴斗徳島/徳島24歳/52.2kg",
+              "name": "5249\n                            /B1三木　　晴斗徳島/徳島24歳/52.0kg",
               "no": "11R",
               "rank": "B1",
               "branch": "",
@@ -67885,7 +66822,7 @@
             },
             {
               "lane": 3,
-              "name": "3300\n                            /A2川崎　　智幸岡山/岡山59歳/53.4kg",
+              "name": "3300\n                            /A2川崎　　智幸岡山/岡山59歳/53.9kg",
               "no": "",
               "rank": "B1",
               "branch": "",
@@ -68593,7 +67530,7 @@
             },
             {
               "lane": 6,
-              "name": "4610\n                            /A1佐藤　　大佑東京/千葉36歳/54.0kg",
+              "name": "4610\n                            /A1佐藤　　大佑東京/千葉36歳/54.1kg",
               "no": "",
               "rank": "B1",
               "branch": "",
@@ -69014,7 +67951,7 @@
             },
             {
               "lane": 3,
-              "name": "4408\n                            /B1仁科　さやか長崎/長崎40歳/47.9kg",
+              "name": "4408\n                            /B1仁科　さやか長崎/長崎40歳/47.7kg",
               "no": "",
               "rank": "B1",
               "branch": "",
@@ -69132,7 +68069,7 @@
             },
             {
               "lane": 4,
-              "name": "4823\n                            /A2中村　　桃佳香川/香川33歳/44.5kg",
+              "name": "4823\n                            /A2中村　　桃佳香川/香川33歳/45.0kg",
               "no": "12R",
               "rank": "B1",
               "branch": "",
@@ -69250,7 +68187,7 @@
             },
             {
               "lane": 5,
-              "name": "4479\n                            /B1矢野　真梨菜山口/福岡38歳/47.0kg",
+              "name": "4479\n                            /B1矢野　真梨菜山口/福岡38歳/47.2kg",
               "no": "",
               "rank": "B1",
               "branch": "",
@@ -69612,7 +68549,7 @@
           "racers": [
             {
               "lane": 1,
-              "name": "4463\n                            /A2三苫　　晃幸福岡/福岡40歳/52.6kg",
+              "name": "4463\n                            /A2三苫　　晃幸福岡/福岡40歳/52.5kg",
               "no": "1R",
               "rank": "B1",
               "branch": "",
@@ -69789,7 +68726,7 @@
             },
             {
               "lane": 2,
-              "name": "3556\n                            /A1田中　信一郎大阪/大阪54歳/53.5kg",
+              "name": "3556\n                            /A1田中　信一郎大阪/大阪54歳/54.0kg",
               "no": "3R",
               "rank": "B1",
               "branch": "",
@@ -70143,7 +69080,7 @@
             },
             {
               "lane": 3,
-              "name": "4594\n                            /B1谷川　　祐一滋賀/滋賀45歳/52.3kg",
+              "name": "4594\n                            /B1谷川　　祐一滋賀/滋賀45歳/52.1kg",
               "no": "5R",
               "rank": "B1",
               "branch": "",
@@ -70497,7 +69434,7 @@
             },
             {
               "lane": 5,
-              "name": "4129\n                            /B1宇野　　博之愛知/愛知46歳/54.7kg",
+              "name": "4129\n                            /B1宇野　　博之愛知/愛知46歳/55.1kg",
               "no": "1R",
               "rank": "B1",
               "branch": "",
@@ -70615,7 +69552,7 @@
             },
             {
               "lane": 6,
-              "name": "4607\n                            /A2鶴田　　勇雄福岡/福岡37歳/52.3kg",
+              "name": "4607\n                            /A2鶴田　　勇雄福岡/福岡37歳/52.1kg",
               "no": "3R",
               "rank": "B1",
               "branch": "",
@@ -71036,7 +69973,7 @@
             },
             {
               "lane": 2,
-              "name": "3900\n                            /A2香川　　素子滋賀/大阪49歳/47.0kg",
+              "name": "3900\n                            /A2香川　　素子滋賀/大阪49歳/47.3kg",
               "no": "4R",
               "rank": "B1",
               "branch": "",
@@ -71272,7 +70209,7 @@
             },
             {
               "lane": 4,
-              "name": "4478\n                            /A1櫻本　あゆみ群馬/栃木38歳/48.7kg",
+              "name": "4478\n                            /A1櫻本　あゆみ群馬/栃木38歳/49.1kg",
               "no": "2R",
               "rank": "B1",
               "branch": "",
@@ -71685,7 +70622,7 @@
             },
             {
               "lane": 6,
-              "name": "3518\n                            /B1倉田　　郁美静岡/愛知58歳/48.6kg",
+              "name": "3518\n                            /B1倉田　　郁美静岡/愛知58歳/48.4kg",
               "no": "2R",
               "rank": "B1",
               "branch": "",
@@ -71752,7 +70689,7 @@
           "racers": [
             {
               "lane": 1,
-              "name": "4504\n                            /A1前田　　将太福岡/福岡38歳/52.4kg",
+              "name": "4504\n                            /A1前田　　将太福岡/福岡38歳/52.7kg",
               "no": "1R",
               "rank": "B1",
               "branch": "",
@@ -72460,7 +71397,7 @@
             },
             {
               "lane": 4,
-              "name": "4415\n                            /A1下出　　卓矢福井/石川40歳/53.6kg",
+              "name": "4415\n                            /A1下出　　卓矢福井/石川40歳/53.7kg",
               "no": "5R",
               "rank": "B1",
               "branch": "",
@@ -72755,7 +71692,7 @@
             },
             {
               "lane": 5,
-              "name": "5249\n                            /B1三木　　晴斗徳島/徳島24歳/52.2kg",
+              "name": "5249\n                            /B1三木　　晴斗徳島/徳島24歳/52.0kg",
               "no": "7R",
               "rank": "B1",
               "branch": "",
@@ -72932,7 +71869,7 @@
             },
             {
               "lane": 6,
-              "name": "4728\n                            /B1山口　　　亮東京/神奈川39歳/52.9kg",
+              "name": "4728\n                            /B1山口　　　亮東京/神奈川39歳/53.3kg",
               "no": "5R",
               "rank": "B1",
               "branch": "",
@@ -73294,7 +72231,7 @@
             },
             {
               "lane": 2,
-              "name": "4313\n                            /A2西村　美智子香川/香川42歳/49.0kg",
+              "name": "4313\n                            /A2西村　美智子香川/香川42歳/48.8kg",
               "no": "6R",
               "rank": "B1",
               "branch": "",
@@ -73589,7 +72526,7 @@
             },
             {
               "lane": 3,
-              "name": "4823\n                            /A2中村　　桃佳香川/香川33歳/44.5kg",
+              "name": "4823\n                            /A2中村　　桃佳香川/香川33歳/45.0kg",
               "no": "8R",
               "rank": "B1",
               "branch": "",
@@ -73943,7 +72880,7 @@
             },
             {
               "lane": 5,
-              "name": "4400\n                            /B1加藤　　奈月福井/福井38歳/50.5kg",
+              "name": "4400\n                            /B1加藤　　奈月福井/福井38歳/51.0kg",
               "no": "6R",
               "rank": "B1",
               "branch": "",
@@ -74002,7 +72939,7 @@
             },
             {
               "lane": 6,
-              "name": "5146\n                            /A2野田　　彩加山口/山口23歳/50.2kg",
+              "name": "5146\n                            /A2野田　　彩加山口/山口23歳/50.3kg",
               "no": "4R",
               "rank": "B1",
               "branch": "",
@@ -78432,11 +77369,11 @@
       "wind": {
         "speed": 0,
         "direction": "",
-        "wave": 0
+        "wave": 1
       },
-      "weather": "水面気象情報気温風速水温波高スタンド",
+      "weather": "水面気象情報　8:50現在気温9.0℃曇り風速0m水温15.0℃波高1cmスタンド",
       "air_temp": null,
-      "water_temp": 0.0,
+      "water_temp": 15.0,
       "races": [
         {
           "race_no": 1,
@@ -78445,7 +77382,7 @@
           "racers": [
             {
               "lane": 1,
-              "name": "3983\n                            /A1須藤　　博倫埼玉/埼玉49歳/52.0kg",
+              "name": "3983\n                            /A1須藤　　博倫埼玉/埼玉49歳/52.2kg",
               "no": "10R",
               "rank": "B1",
               "branch": "",
@@ -79153,7 +78090,7 @@
             },
             {
               "lane": 5,
-              "name": "5393\n                            /B2藤原　　　駿大阪/奈良25歳/54.8kg",
+              "name": "5393\n                            /B2藤原　　　駿大阪/奈良25歳/55.1kg",
               "no": "",
               "rank": "B1",
               "branch": "",
@@ -79810,7 +78747,7 @@
             },
             {
               "lane": 3,
-              "name": "3757\n                            /A2畑　　　和宏広島/広島55歳/52.5kg",
+              "name": "3757\n                            /A2畑　　　和宏広島/広島55歳/52.0kg",
               "no": "11R",
               "rank": "B1",
               "branch": "",
@@ -80046,7 +78983,7 @@
             },
             {
               "lane": 4,
-              "name": "4521\n                            /B1小池　　公生福岡/福岡39歳/51.5kg",
+              "name": "4521\n                            /B1小池　　公生福岡/福岡39歳/52.1kg",
               "no": "7R",
               "rank": "B1",
               "branch": "",
@@ -80459,7 +79396,7 @@
             },
             {
               "lane": 5,
-              "name": "4781\n                            /B2西舘　　果里東京/神奈川40歳/48.9kg",
+              "name": "4781\n                            /B2西舘　　果里東京/神奈川40歳/49.3kg",
               "no": "9R",
               "rank": "B1",
               "branch": "",
@@ -80518,7 +79455,7 @@
             },
             {
               "lane": 6,
-              "name": "4123\n                            /A1細川　　裕子愛知/愛知45歳/47.0kg",
+              "name": "4123\n                            /A1細川　　裕子愛知/愛知45歳/46.5kg",
               "no": "10R",
               "rank": "B1",
               "branch": "",
@@ -80585,7 +79522,7 @@
           "racers": [
             {
               "lane": 1,
-              "name": "4873\n                            /B1蒲原　　健太佐賀/佐賀33歳/52.1kg",
+              "name": "4873\n                            /B1蒲原　　健太佐賀/佐賀33歳/52.0kg",
               "no": "11R",
               "rank": "B1",
               "branch": "",
@@ -81175,7 +80112,7 @@
             },
             {
               "lane": 4,
-              "name": "5109\n                            /B1川崎　　智稔岡山/岡山27歳/52.5kg",
+              "name": "5109\n                            /B1川崎　　智稔岡山/岡山27歳/52.0kg",
               "no": "9R",
               "rank": "B1",
               "branch": "",
@@ -81588,7 +80525,7 @@
             },
             {
               "lane": 6,
-              "name": "4295\n                            /A1小坂　　尚哉兵庫/大阪40歳/52.1kg",
+              "name": "4295\n                            /A1小坂　　尚哉兵庫/大阪40歳/52.0kg",
               "no": "12R",
               "rank": "B1",
               "branch": "",
@@ -82363,7 +81300,7 @@
             },
             {
               "lane": 5,
-              "name": "4533\n                            /B1峰重　　侑治岡山/岡山38歳/50.5kg",
+              "name": "4533\n                            /B1峰重　　侑治岡山/岡山38歳/51.0kg",
               "no": "8R",
               "rank": "B1",
               "branch": "",
@@ -82540,7 +81477,7 @@
             },
             {
               "lane": 6,
-              "name": "5437\n                            /B2中澤　　里桜香川/香川21歳/50.4kg",
+              "name": "5437\n                            /B2中澤　　里桜香川/香川21歳/50.6kg",
               "no": "",
               "rank": "B1",
               "branch": "",
@@ -82725,7 +81662,7 @@
           "racers": [
             {
               "lane": 1,
-              "name": "4708\n                            /B1半田　　尚也広島/広島37歳/53.0kg",
+              "name": "4708\n                            /B1半田　　尚也広島/広島37歳/52.9kg",
               "no": "10R",
               "rank": "B1",
               "branch": "",
@@ -83492,7 +82429,7 @@
             },
             {
               "lane": 5,
-              "name": "4925\n                            /A2森　　　悠稀兵庫/兵庫34歳/52.2kg",
+              "name": "4925\n                            /A2森　　　悠稀兵庫/兵庫34歳/52.0kg",
               "no": "11R",
               "rank": "B1",
               "branch": "",
@@ -84739,7 +83676,7 @@
             },
             {
               "lane": 5,
-              "name": "4195\n                            /B1前川　　守嗣福岡/沖縄44歳/56.9kg",
+              "name": "4195\n                            /B1前川　　守嗣福岡/沖縄44歳/57.1kg",
               "no": "",
               "rank": "B1",
               "branch": "",
@@ -84798,7 +83735,7 @@
             },
             {
               "lane": 6,
-              "name": "5058\n                            /A1前原　　大道岡山/岡山30歳/52.1kg",
+              "name": "5058\n                            /A1前原　　大道岡山/岡山30歳/52.0kg",
               "no": "11R",
               "rank": "B1",
               "branch": "",
@@ -84865,7 +83802,7 @@
           "racers": [
             {
               "lane": 1,
-              "name": "4938\n                            /A1小芦　るり華佐賀/佐賀29歳/47.3kg",
+              "name": "4938\n                            /A1小芦　るり華佐賀/佐賀29歳/47.2kg",
               "no": "12R",
               "rank": "B1",
               "branch": "",
@@ -85101,7 +84038,7 @@
             },
             {
               "lane": 2,
-              "name": "4521\n                            /B1小池　　公生福岡/福岡39歳/51.5kg",
+              "name": "4521\n                            /B1小池　　公生福岡/福岡39歳/52.1kg",
               "no": "2R",
               "rank": "B1",
               "branch": "",
@@ -85337,7 +84274,7 @@
             },
             {
               "lane": 3,
-              "name": "4114\n                            /B1深澤　　達徳東京/山梨46歳/52.3kg",
+              "name": "4114\n                            /B1深澤　　達徳東京/山梨46歳/52.1kg",
               "no": "",
               "rank": "B1",
               "branch": "",
@@ -85573,7 +84510,7 @@
             },
             {
               "lane": 4,
-              "name": "5243\n                            /B1三馬　　崇史広島/広島26歳/53.0kg",
+              "name": "5243\n                            /B1三馬　　崇史広島/広島26歳/53.2kg",
               "no": "11R",
               "rank": "B1",
               "branch": "",
@@ -85809,7 +84746,7 @@
             },
             {
               "lane": 6,
-              "name": "5124\n                            /B1上瀧　　絢也佐賀/佐賀30歳/52.7kg",
+              "name": "5124\n                            /B1上瀧　　絢也佐賀/佐賀30歳/53.1kg",
               "no": "",
               "rank": "B1",
               "branch": "",
@@ -86053,7 +84990,7 @@
             },
             {
               "lane": 2,
-              "name": "4533\n                            /B1峰重　　侑治岡山/岡山38歳/50.5kg",
+              "name": "4533\n                            /B1峰重　　侑治岡山/岡山38歳/51.0kg",
               "no": "4R",
               "rank": "B1",
               "branch": "",
@@ -86112,7 +85049,7 @@
             },
             {
               "lane": 3,
-              "name": "4630\n                            /A2岩永　　雅人愛知/愛知39歳/52.0kg",
+              "name": "4630\n                            /A2岩永　　雅人愛知/愛知39歳/52.1kg",
               "no": "",
               "rank": "B1",
               "branch": "",
@@ -86643,7 +85580,7 @@
             },
             {
               "lane": 5,
-              "name": "4384\n                            /A1鶴本　　崇文大阪/大阪41歳/53.5kg",
+              "name": "4384\n                            /A1鶴本　　崇文大阪/大阪41歳/53.6kg",
               "no": "",
               "rank": "B1",
               "branch": "",
@@ -86820,7 +85757,7 @@
             },
             {
               "lane": 6,
-              "name": "5481\n                            /B2阿久根　芳仁大阪/大阪23歳/55.6kg",
+              "name": "5481\n                            /B2阿久根　芳仁大阪/大阪23歳/57.2kg",
               "no": "",
               "rank": "B1",
               "branch": "",
@@ -87005,7 +85942,7 @@
           "racers": [
             {
               "lane": 1,
-              "name": "5109\n                            /B1川崎　　智稔岡山/岡山27歳/52.5kg",
+              "name": "5109\n                            /B1川崎　　智稔岡山/岡山27歳/52.0kg",
               "no": "3R",
               "rank": "B1",
               "branch": "",
@@ -87182,7 +86119,7 @@
             },
             {
               "lane": 2,
-              "name": "4781\n                            /B2西舘　　果里東京/神奈川40歳/48.9kg",
+              "name": "4781\n                            /B2西舘　　果里東京/神奈川40歳/49.3kg",
               "no": "2R",
               "rank": "B1",
               "branch": "",
@@ -87595,7 +86532,7 @@
             },
             {
               "lane": 4,
-              "name": "3448\n                            /B1高山　　秀雄群馬/群馬56歳/53.2kg",
+              "name": "3448\n                            /B1高山　　秀雄群馬/群馬56歳/53.4kg",
               "no": "",
               "rank": "B1",
               "branch": "",
@@ -88075,7 +87012,7 @@
           "racers": [
             {
               "lane": 1,
-              "name": "4123\n                            /A1細川　　裕子愛知/愛知45歳/47.0kg",
+              "name": "4123\n                            /A1細川　　裕子愛知/愛知45歳/46.5kg",
               "no": "2R",
               "rank": "B1",
               "branch": "",
@@ -88370,7 +87307,7 @@
             },
             {
               "lane": 2,
-              "name": "3983\n                            /A1須藤　　博倫埼玉/埼玉49歳/52.0kg",
+              "name": "3983\n                            /A1須藤　　博倫埼玉/埼玉49歳/52.2kg",
               "no": "1R",
               "rank": "B1",
               "branch": "",
@@ -89078,7 +88015,7 @@
             },
             {
               "lane": 6,
-              "name": "4708\n                            /B1半田　　尚也広島/広島37歳/53.0kg",
+              "name": "4708\n                            /B1半田　　尚也広島/広島37歳/52.9kg",
               "no": "5R",
               "rank": "B1",
               "branch": "",
@@ -89145,7 +88082,7 @@
           "racers": [
             {
               "lane": 1,
-              "name": "5058\n                            /A1前原　　大道岡山/岡山30歳/52.1kg",
+              "name": "5058\n                            /A1前原　　大道岡山/岡山30歳/52.0kg",
               "no": "6R",
               "rank": "B1",
               "branch": "",
@@ -89499,7 +88436,7 @@
             },
             {
               "lane": 2,
-              "name": "4925\n                            /A2森　　　悠稀兵庫/兵庫34歳/52.2kg",
+              "name": "4925\n                            /A2森　　　悠稀兵庫/兵庫34歳/52.0kg",
               "no": "5R",
               "rank": "B1",
               "branch": "",
@@ -89617,7 +88554,7 @@
             },
             {
               "lane": 3,
-              "name": "5243\n                            /B1三馬　　崇史広島/広島26歳/53.0kg",
+              "name": "5243\n                            /B1三馬　　崇史広島/広島26歳/53.2kg",
               "no": "7R",
               "rank": "B1",
               "branch": "",
@@ -89794,7 +88731,7 @@
             },
             {
               "lane": 4,
-              "name": "3757\n                            /A2畑　　　和宏広島/広島55歳/52.5kg",
+              "name": "3757\n                            /A2畑　　　和宏広島/広島55歳/52.0kg",
               "no": "2R",
               "rank": "B1",
               "branch": "",
@@ -89971,7 +88908,7 @@
             },
             {
               "lane": 5,
-              "name": "4873\n                            /B1蒲原　　健太佐賀/佐賀33歳/52.1kg",
+              "name": "4873\n                            /B1蒲原　　健太佐賀/佐賀33歳/52.0kg",
               "no": "3R",
               "rank": "B1",
               "branch": "",
@@ -90215,7 +89152,7 @@
           "racers": [
             {
               "lane": 1,
-              "name": "4295\n                            /A1小坂　　尚哉兵庫/大阪40歳/52.1kg",
+              "name": "4295\n                            /A1小坂　　尚哉兵庫/大阪40歳/52.0kg",
               "no": "3R",
               "rank": "B1",
               "branch": "",
@@ -90923,7 +89860,7 @@
             },
             {
               "lane": 4,
-              "name": "4938\n                            /A1小芦　るり華佐賀/佐賀29歳/47.3kg",
+              "name": "4938\n                            /A1小芦　るり華佐賀/佐賀29歳/47.2kg",
               "no": "7R",
               "rank": "B1",
               "branch": "",
@@ -95648,20 +94585,20 @@
       "wind": {
         "speed": 0,
         "direction": "",
-        "wave": 0
+        "wave": 1
       },
-      "weather": "水面気象情報気温風速水温波高スタンド",
+      "weather": "水面気象情報　8:46現在気温9.6℃曇り風速1m水温12.3℃波高1cmスタンド",
       "air_temp": null,
-      "water_temp": 0.0,
+      "water_temp": 12.3,
       "races": [
         {
           "race_no": 1,
           "time": "08:43",
-          "status": "待機中",
+          "status": "進行中",
           "racers": [
             {
               "lane": 1,
-              "name": "5009\n                            /A2大賀　龍之介福岡/福岡29歳/55.1kg",
+              "name": "5009\n                            /A2大賀　龍之介福岡/福岡29歳/54.2kg",
               "no": "12R",
               "rank": "B1",
               "branch": "",
@@ -95720,7 +94657,7 @@
             },
             {
               "lane": 2,
-              "name": "5407\n                            /B1中岡　　　駿香川/香川22歳/52.2kg",
+              "name": "5407\n                            /B1中岡　　　駿香川/香川22歳/52.3kg",
               "no": "8R",
               "rank": "B1",
               "branch": "",
@@ -95956,7 +94893,7 @@
             },
             {
               "lane": 6,
-              "name": "5206\n                            /B1梅原　　祥平岡山/鳥取29歳/52.5kg",
+              "name": "5206\n                            /B1梅原　　祥平岡山/鳥取29歳/52.4kg",
               "no": "",
               "rank": "B1",
               "branch": "",
@@ -96023,7 +94960,7 @@
           "racers": [
             {
               "lane": 1,
-              "name": "5252\n                            /A2荒木　　颯斗愛知/愛知24歳/52.4kg",
+              "name": "5252\n                            /A2荒木　　颯斗愛知/愛知24歳/52.0kg",
               "no": "8R",
               "rank": "B1",
               "branch": "",
@@ -96082,7 +95019,7 @@
             },
             {
               "lane": 2,
-              "name": "5131\n                            /B1江藤　　敦宏福岡/福岡27歳/52.6kg",
+              "name": "5131\n                            /B1江藤　　敦宏福岡/福岡27歳/52.7kg",
               "no": "",
               "rank": "B1",
               "branch": "",
@@ -96141,7 +95078,7 @@
             },
             {
               "lane": 3,
-              "name": "5232\n                            /B1樅山　　拓馬愛知/愛知29歳/52.1kg",
+              "name": "5232\n                            /B1樅山　　拓馬愛知/愛知29歳/52.0kg",
               "no": "6R",
               "rank": "B1",
               "branch": "",
@@ -96318,7 +95255,7 @@
             },
             {
               "lane": 6,
-              "name": "5388\n                            /B1佐野　　優都徳島/高知20歳/52.0kg",
+              "name": "5388\n                            /B1佐野　　優都徳島/高知20歳/50.5kg",
               "no": "",
               "rank": "B1",
               "branch": "",
@@ -96385,7 +95322,7 @@
           "racers": [
             {
               "lane": 1,
-              "name": "5145\n                            /A2島川　　海輝山口/山口23歳/54.1kg",
+              "name": "5145\n                            /A2島川　　海輝山口/山口23歳/53.0kg",
               "no": "",
               "rank": "B1",
               "branch": "",
@@ -96444,7 +95381,7 @@
             },
             {
               "lane": 2,
-              "name": "5318\n                            /B1河内　　一馬愛知/愛知25歳/53.6kg",
+              "name": "5318\n                            /B1河内　　一馬愛知/愛知25歳/53.3kg",
               "no": "7R",
               "rank": "B1",
               "branch": "",
@@ -96503,7 +95440,7 @@
             },
             {
               "lane": 3,
-              "name": "5229\n                            /A2吉川　　晴人滋賀/滋賀23歳/55.3kg",
+              "name": "5229\n                            /A2吉川　　晴人滋賀/滋賀23歳/54.3kg",
               "no": "11R",
               "rank": "B1",
               "branch": "",
@@ -96562,7 +95499,7 @@
             },
             {
               "lane": 4,
-              "name": "5169\n                            /B2堀本　　翔太愛知/愛知26歳/50.5kg",
+              "name": "5169\n                            /B2堀本　　翔太愛知/愛知26歳/49.5kg",
               "no": "",
               "rank": "B1",
               "branch": "",
@@ -96621,7 +95558,7 @@
             },
             {
               "lane": 5,
-              "name": "5298\n                            /A1水谷　　理人香川/香川24歳/51.5kg",
+              "name": "5298\n                            /A1水谷　　理人香川/香川24歳/51.0kg",
               "no": "9R",
               "rank": "B1",
               "branch": "",
@@ -96747,7 +95684,7 @@
           "racers": [
             {
               "lane": 1,
-              "name": "5034\n                            /A1若林　　義人静岡/静岡28歳/55.8kg",
+              "name": "5034\n                            /A1若林　　義人静岡/静岡28歳/54.6kg",
               "no": "12R",
               "rank": "B1",
               "branch": "",
@@ -96806,7 +95743,7 @@
             },
             {
               "lane": 2,
-              "name": "5235\n                            /B2岩田　　　凌大阪/和歌山27歳/54.6kg",
+              "name": "5235\n                            /B2岩田　　　凌大阪/和歌山27歳/53.3kg",
               "no": "11R",
               "rank": "B1",
               "branch": "",
@@ -96865,7 +95802,7 @@
             },
             {
               "lane": 3,
-              "name": "5152\n                            /B1丸山　　祐也福岡/福岡31歳/50.5kg",
+              "name": "5152\n                            /B1丸山　　祐也福岡/福岡31歳/51.0kg",
               "no": "9R",
               "rank": "B1",
               "branch": "",
@@ -96924,7 +95861,7 @@
             },
             {
               "lane": 4,
-              "name": "5255\n                            /A1藤原　　仙二滋賀/滋賀23歳/53.1kg",
+              "name": "5255\n                            /A1藤原　　仙二滋賀/滋賀23歳/53.2kg",
               "no": "10R",
               "rank": "B1",
               "branch": "",
@@ -96983,7 +95920,7 @@
             },
             {
               "lane": 5,
-              "name": "5293\n                            /B1眞崎　　武蔵静岡/神奈川25歳/52.2kg",
+              "name": "5293\n                            /B1眞崎　　武蔵静岡/神奈川25歳/52.1kg",
               "no": "8R",
               "rank": "B1",
               "branch": "",
@@ -97042,7 +95979,7 @@
             },
             {
               "lane": 6,
-              "name": "5134\n                            /A2大原　　祥昌広島/広島27歳/53.1kg",
+              "name": "5134\n                            /A2大原　　祥昌広島/広島27歳/53.5kg",
               "no": "",
               "rank": "B1",
               "branch": "",
@@ -97109,7 +96046,7 @@
           "racers": [
             {
               "lane": 1,
-              "name": "5196\n                            /A1鰐部　太空海愛知/愛知25歳/53.9kg",
+              "name": "5196\n                            /A1鰐部　太空海愛知/愛知25歳/53.4kg",
               "no": "11R",
               "rank": "B1",
               "branch": "",
@@ -97227,7 +96164,7 @@
             },
             {
               "lane": 3,
-              "name": "5385\n                            /B1鈴木　　柊介静岡/静岡21歳/55.1kg",
+              "name": "5385\n                            /B1鈴木　　柊介静岡/静岡21歳/54.9kg",
               "no": "",
               "rank": "B1",
               "branch": "",
@@ -97286,7 +96223,7 @@
             },
             {
               "lane": 4,
-              "name": "5312\n                            /B1川辺　　郭人佐賀/佐賀26歳/53.6kg",
+              "name": "5312\n                            /B1川辺　　郭人佐賀/佐賀26歳/53.4kg",
               "no": "",
               "rank": "B1",
               "branch": "",
@@ -97345,7 +96282,7 @@
             },
             {
               "lane": 5,
-              "name": "5364\n                            /B1金子　　怜央群馬/群馬27歳/52.8kg",
+              "name": "5364\n                            /B1金子　　怜央群馬/群馬27歳/52.0kg",
               "no": "9R",
               "rank": "B1",
               "branch": "",
@@ -97404,7 +96341,7 @@
             },
             {
               "lane": 6,
-              "name": "5330\n                            /A2安河内鈴之介福岡/福岡23歳/52.2kg",
+              "name": "5330\n                            /A2安河内鈴之介福岡/福岡23歳/52.3kg",
               "no": "12R",
               "rank": "B1",
               "branch": "",
@@ -97530,7 +96467,7 @@
             },
             {
               "lane": 2,
-              "name": "5141\n                            /A1大澤　　風葵群馬/群馬25歳/51.0kg",
+              "name": "5141\n                            /A1大澤　　風葵群馬/群馬25歳/51.5kg",
               "no": "12R",
               "rank": "B1",
               "branch": "",
@@ -97589,7 +96526,7 @@
             },
             {
               "lane": 3,
-              "name": "5234\n                            /A1塚越　　海斗群馬/群馬28歳/53.3kg",
+              "name": "5234\n                            /A1塚越　　海斗群馬/群馬28歳/52.8kg",
               "no": "11R",
               "rank": "B1",
               "branch": "",
@@ -97648,7 +96585,7 @@
             },
             {
               "lane": 4,
-              "name": "5375\n                            /B1庄島　　潤成山口/山口22歳/53.3kg",
+              "name": "5375\n                            /B1庄島　　潤成山口/山口22歳/53.7kg",
               "no": "",
               "rank": "B1",
               "branch": "",
@@ -97707,7 +96644,7 @@
             },
             {
               "lane": 5,
-              "name": "5232\n                            /B1樅山　　拓馬愛知/愛知29歳/52.1kg",
+              "name": "5232\n                            /B1樅山　　拓馬愛知/愛知29歳/52.0kg",
               "no": "2R",
               "rank": "B1",
               "branch": "",
@@ -97766,7 +96703,7 @@
             },
             {
               "lane": 6,
-              "name": "5166\n                            /A2仲道　　大輔愛知/愛知26歳/52.0kg",
+              "name": "5166\n                            /A2仲道　　大輔愛知/愛知26歳/51.5kg",
               "no": "10R",
               "rank": "B1",
               "branch": "",
@@ -97833,7 +96770,7 @@
           "racers": [
             {
               "lane": 1,
-              "name": "5223\n                            /B1森清　　友翔福岡/福岡25歳/53.9kg",
+              "name": "5223\n                            /B1森清　　友翔福岡/福岡25歳/53.7kg",
               "no": "11R",
               "rank": "B1",
               "branch": "",
@@ -98068,8 +97005,67 @@
               "mae_zuke": false
             },
             {
+              "lane": 4,
+              "name": "２",
+              "no": "",
+              "rank": "B1",
+              "branch": "",
+              "motor_no": 0,
+              "motor_2rate": 0.0,
+              "boat_no": 0,
+              "boat_2rate": 0.0,
+              "course_stats": {
+                "1": 0.0,
+                "2": 0.0,
+                "3": 0.0,
+                "4": 0.0,
+                "5": 0.0,
+                "6": 0.0
+              },
+              "course_detail": {
+                "1": {
+                  "win": 0.0,
+                  "place2": 0.0,
+                  "place3": 0.0
+                },
+                "2": {
+                  "win": 0.0,
+                  "place2": 0.0,
+                  "place3": 0.0
+                },
+                "3": {
+                  "win": 0.0,
+                  "place2": 0.0,
+                  "place3": 0.0
+                },
+                "4": {
+                  "win": 0.0,
+                  "place2": 0.0,
+                  "place3": 0.0
+                },
+                "5": {
+                  "win": 0.0,
+                  "place2": 0.0,
+                  "place3": 0.0
+                },
+                "6": {
+                  "win": 0.0,
+                  "place2": 0.0,
+                  "place3": 0.0
+                }
+              },
+              "st_avg": 0.18,
+              "tenji_time": null,
+              "tenji_st": null,
+              "recent_results": [],
+              "style": "差し",
+              "local_rate": 0.0,
+              "flying": 0,
+              "mae_zuke": false
+            },
+            {
               "lane": 5,
-              "name": "5318\n                            /B1河内　　一馬愛知/愛知25歳/53.6kg",
+              "name": "5318\n                            /B1河内　　一馬愛知/愛知25歳/53.3kg",
               "no": "3R",
               "rank": "B1",
               "branch": "",
@@ -98128,7 +97124,66 @@
             },
             {
               "lane": 6,
-              "name": "5266\n                            /B1石田　　勇斗愛知/愛知26歳/53.2kg",
+              "name": "3",
+              "no": "",
+              "rank": "B1",
+              "branch": "",
+              "motor_no": 0,
+              "motor_2rate": 0.0,
+              "boat_no": 0,
+              "boat_2rate": 0.0,
+              "course_stats": {
+                "1": 0.0,
+                "2": 0.0,
+                "3": 0.0,
+                "4": 0.0,
+                "5": 0.0,
+                "6": 0.0
+              },
+              "course_detail": {
+                "1": {
+                  "win": 0.0,
+                  "place2": 0.0,
+                  "place3": 0.0
+                },
+                "2": {
+                  "win": 0.0,
+                  "place2": 0.0,
+                  "place3": 0.0
+                },
+                "3": {
+                  "win": 0.0,
+                  "place2": 0.0,
+                  "place3": 0.0
+                },
+                "4": {
+                  "win": 0.0,
+                  "place2": 0.0,
+                  "place3": 0.0
+                },
+                "5": {
+                  "win": 0.0,
+                  "place2": 0.0,
+                  "place3": 0.0
+                },
+                "6": {
+                  "win": 0.0,
+                  "place2": 0.0,
+                  "place3": 0.0
+                }
+              },
+              "st_avg": 0.18,
+              "tenji_time": null,
+              "tenji_st": null,
+              "recent_results": [],
+              "style": "差し",
+              "local_rate": 0.0,
+              "flying": 0,
+              "mae_zuke": false
+            },
+            {
+              "lane": 6,
+              "name": "5266\n                            /B1石田　　勇斗愛知/愛知26歳/53.0kg",
               "no": "",
               "rank": "B1",
               "branch": "",
@@ -98195,7 +97250,7 @@
           "racers": [
             {
               "lane": 1,
-              "name": "5313\n                            /B1鈴木　　唯央群馬/群馬26歳/51.5kg",
+              "name": "5313\n                            /B1鈴木　　唯央群馬/群馬26歳/52.0kg",
               "no": "",
               "rank": "B1",
               "branch": "",
@@ -98254,7 +97309,7 @@
             },
             {
               "lane": 2,
-              "name": "5142\n                            /A1常住　　　蓮佐賀/佐賀25歳/50.5kg",
+              "name": "5142\n                            /A1常住　　　蓮佐賀/佐賀25歳/51.0kg",
               "no": "12R",
               "rank": "B1",
               "branch": "",
@@ -98313,7 +97368,7 @@
             },
             {
               "lane": 3,
-              "name": "5407\n                            /B1中岡　　　駿香川/香川22歳/52.2kg",
+              "name": "5407\n                            /B1中岡　　　駿香川/香川22歳/52.3kg",
               "no": "1R",
               "rank": "B1",
               "branch": "",
@@ -98372,7 +97427,7 @@
             },
             {
               "lane": 4,
-              "name": "5293\n                            /B1眞崎　　武蔵静岡/神奈川25歳/52.2kg",
+              "name": "5293\n                            /B1眞崎　　武蔵静岡/神奈川25歳/52.1kg",
               "no": "4R",
               "rank": "B1",
               "branch": "",
@@ -98431,7 +97486,125 @@
             },
             {
               "lane": 5,
-              "name": "5252\n                            /A2荒木　　颯斗愛知/愛知24歳/52.4kg",
+              "name": "2",
+              "no": "",
+              "rank": "B1",
+              "branch": "",
+              "motor_no": 0,
+              "motor_2rate": 0.0,
+              "boat_no": 0,
+              "boat_2rate": 0.0,
+              "course_stats": {
+                "1": 0.0,
+                "2": 0.0,
+                "3": 0.0,
+                "4": 0.0,
+                "5": 0.0,
+                "6": 0.0
+              },
+              "course_detail": {
+                "1": {
+                  "win": 0.0,
+                  "place2": 0.0,
+                  "place3": 0.0
+                },
+                "2": {
+                  "win": 0.0,
+                  "place2": 0.0,
+                  "place3": 0.0
+                },
+                "3": {
+                  "win": 0.0,
+                  "place2": 0.0,
+                  "place3": 0.0
+                },
+                "4": {
+                  "win": 0.0,
+                  "place2": 0.0,
+                  "place3": 0.0
+                },
+                "5": {
+                  "win": 0.0,
+                  "place2": 0.0,
+                  "place3": 0.0
+                },
+                "6": {
+                  "win": 0.0,
+                  "place2": 0.0,
+                  "place3": 0.0
+                }
+              },
+              "st_avg": 0.18,
+              "tenji_time": null,
+              "tenji_st": null,
+              "recent_results": [],
+              "style": "差し",
+              "local_rate": 0.0,
+              "flying": 0,
+              "mae_zuke": false
+            },
+            {
+              "lane": 5,
+              "name": "４",
+              "no": "",
+              "rank": "B1",
+              "branch": "",
+              "motor_no": 0,
+              "motor_2rate": 0.0,
+              "boat_no": 0,
+              "boat_2rate": 0.0,
+              "course_stats": {
+                "1": 0.0,
+                "2": 0.0,
+                "3": 0.0,
+                "4": 0.0,
+                "5": 0.0,
+                "6": 0.0
+              },
+              "course_detail": {
+                "1": {
+                  "win": 0.0,
+                  "place2": 0.0,
+                  "place3": 0.0
+                },
+                "2": {
+                  "win": 0.0,
+                  "place2": 0.0,
+                  "place3": 0.0
+                },
+                "3": {
+                  "win": 0.0,
+                  "place2": 0.0,
+                  "place3": 0.0
+                },
+                "4": {
+                  "win": 0.0,
+                  "place2": 0.0,
+                  "place3": 0.0
+                },
+                "5": {
+                  "win": 0.0,
+                  "place2": 0.0,
+                  "place3": 0.0
+                },
+                "6": {
+                  "win": 0.0,
+                  "place2": 0.0,
+                  "place3": 0.0
+                }
+              },
+              "st_avg": 0.18,
+              "tenji_time": null,
+              "tenji_st": null,
+              "recent_results": [],
+              "style": "差し",
+              "local_rate": 0.0,
+              "flying": 0,
+              "mae_zuke": false
+            },
+            {
+              "lane": 5,
+              "name": "5252\n                            /A2荒木　　颯斗愛知/愛知24歳/52.0kg",
               "no": "2R",
               "rank": "B1",
               "branch": "",
@@ -98557,7 +97730,7 @@
           "racers": [
             {
               "lane": 1,
-              "name": "5298\n                            /A1水谷　　理人香川/香川24歳/51.5kg",
+              "name": "5298\n                            /A1水谷　　理人香川/香川24歳/51.0kg",
               "no": "3R",
               "rank": "B1",
               "branch": "",
@@ -98616,7 +97789,7 @@
             },
             {
               "lane": 2,
-              "name": "5152\n                            /B1丸山　　祐也福岡/福岡31歳/50.5kg",
+              "name": "5152\n                            /B1丸山　　祐也福岡/福岡31歳/51.0kg",
               "no": "4R",
               "rank": "B1",
               "branch": "",
@@ -98733,8 +97906,67 @@
               "mae_zuke": false
             },
             {
+              "lane": 3,
+              "name": "５",
+              "no": "",
+              "rank": "B1",
+              "branch": "",
+              "motor_no": 0,
+              "motor_2rate": 0.0,
+              "boat_no": 0,
+              "boat_2rate": 0.0,
+              "course_stats": {
+                "1": 0.0,
+                "2": 0.0,
+                "3": 0.0,
+                "4": 0.0,
+                "5": 0.0,
+                "6": 0.0
+              },
+              "course_detail": {
+                "1": {
+                  "win": 0.0,
+                  "place2": 0.0,
+                  "place3": 0.0
+                },
+                "2": {
+                  "win": 0.0,
+                  "place2": 0.0,
+                  "place3": 0.0
+                },
+                "3": {
+                  "win": 0.0,
+                  "place2": 0.0,
+                  "place3": 0.0
+                },
+                "4": {
+                  "win": 0.0,
+                  "place2": 0.0,
+                  "place3": 0.0
+                },
+                "5": {
+                  "win": 0.0,
+                  "place2": 0.0,
+                  "place3": 0.0
+                },
+                "6": {
+                  "win": 0.0,
+                  "place2": 0.0,
+                  "place3": 0.0
+                }
+              },
+              "st_avg": 0.18,
+              "tenji_time": null,
+              "tenji_st": null,
+              "recent_results": [],
+              "style": "差し",
+              "local_rate": 0.0,
+              "flying": 0,
+              "mae_zuke": false
+            },
+            {
               "lane": 4,
-              "name": "5364\n                            /B1金子　　怜央群馬/群馬27歳/52.8kg",
+              "name": "5364\n                            /B1金子　　怜央群馬/群馬27歳/52.0kg",
               "no": "5R",
               "rank": "B1",
               "branch": "",
@@ -98742,6 +97974,65 @@
               "motor_2rate": 0.0,
               "boat_no": 4,
               "boat_2rate": 3.0,
+              "course_stats": {
+                "1": 0.0,
+                "2": 0.0,
+                "3": 0.0,
+                "4": 0.0,
+                "5": 0.0,
+                "6": 0.0
+              },
+              "course_detail": {
+                "1": {
+                  "win": 0.0,
+                  "place2": 0.0,
+                  "place3": 0.0
+                },
+                "2": {
+                  "win": 0.0,
+                  "place2": 0.0,
+                  "place3": 0.0
+                },
+                "3": {
+                  "win": 0.0,
+                  "place2": 0.0,
+                  "place3": 0.0
+                },
+                "4": {
+                  "win": 0.0,
+                  "place2": 0.0,
+                  "place3": 0.0
+                },
+                "5": {
+                  "win": 0.0,
+                  "place2": 0.0,
+                  "place3": 0.0
+                },
+                "6": {
+                  "win": 0.0,
+                  "place2": 0.0,
+                  "place3": 0.0
+                }
+              },
+              "st_avg": 0.18,
+              "tenji_time": null,
+              "tenji_st": null,
+              "recent_results": [],
+              "style": "差し",
+              "local_rate": 0.0,
+              "flying": 0,
+              "mae_zuke": false
+            },
+            {
+              "lane": 5,
+              "name": "4",
+              "no": "",
+              "rank": "B1",
+              "branch": "",
+              "motor_no": 0,
+              "motor_2rate": 0.0,
+              "boat_no": 0,
+              "boat_2rate": 0.0,
               "course_stats": {
                 "1": 0.0,
                 "2": 0.0,
@@ -98919,7 +98210,7 @@
           "racers": [
             {
               "lane": 1,
-              "name": "5255\n                            /A1藤原　　仙二滋賀/滋賀23歳/53.1kg",
+              "name": "5255\n                            /A1藤原　　仙二滋賀/滋賀23歳/53.2kg",
               "no": "4R",
               "rank": "B1",
               "branch": "",
@@ -99096,7 +98387,66 @@
             },
             {
               "lane": 4,
-              "name": "5178\n                            /B1成貞　　琳平愛知/岡山30歳/53.9kg",
+              "name": "5",
+              "no": "",
+              "rank": "B1",
+              "branch": "",
+              "motor_no": 0,
+              "motor_2rate": 0.0,
+              "boat_no": 0,
+              "boat_2rate": 0.0,
+              "course_stats": {
+                "1": 0.0,
+                "2": 0.0,
+                "3": 0.0,
+                "4": 0.0,
+                "5": 0.0,
+                "6": 0.0
+              },
+              "course_detail": {
+                "1": {
+                  "win": 0.0,
+                  "place2": 0.0,
+                  "place3": 0.0
+                },
+                "2": {
+                  "win": 0.0,
+                  "place2": 0.0,
+                  "place3": 0.0
+                },
+                "3": {
+                  "win": 0.0,
+                  "place2": 0.0,
+                  "place3": 0.0
+                },
+                "4": {
+                  "win": 0.0,
+                  "place2": 0.0,
+                  "place3": 0.0
+                },
+                "5": {
+                  "win": 0.0,
+                  "place2": 0.0,
+                  "place3": 0.0
+                },
+                "6": {
+                  "win": 0.0,
+                  "place2": 0.0,
+                  "place3": 0.0
+                }
+              },
+              "st_avg": 0.18,
+              "tenji_time": null,
+              "tenji_st": null,
+              "recent_results": [],
+              "style": "差し",
+              "local_rate": 0.0,
+              "flying": 0,
+              "mae_zuke": false
+            },
+            {
+              "lane": 4,
+              "name": "5178\n                            /B1成貞　　琳平愛知/岡山30歳/53.6kg",
               "no": "",
               "rank": "B1",
               "branch": "",
@@ -99155,7 +98505,7 @@
             },
             {
               "lane": 5,
-              "name": "5166\n                            /A2仲道　　大輔愛知/愛知26歳/52.0kg",
+              "name": "5166\n                            /A2仲道　　大輔愛知/愛知26歳/51.5kg",
               "no": "6R",
               "rank": "B1",
               "branch": "",
@@ -99214,7 +98564,66 @@
             },
             {
               "lane": 6,
-              "name": "5018\n                            /A1竹下　　大樹福岡/福岡27歳/54.3kg",
+              "name": "６",
+              "no": "",
+              "rank": "B1",
+              "branch": "",
+              "motor_no": 0,
+              "motor_2rate": 0.0,
+              "boat_no": 0,
+              "boat_2rate": 0.0,
+              "course_stats": {
+                "1": 0.0,
+                "2": 0.0,
+                "3": 0.0,
+                "4": 0.0,
+                "5": 0.0,
+                "6": 0.0
+              },
+              "course_detail": {
+                "1": {
+                  "win": 0.0,
+                  "place2": 0.0,
+                  "place3": 0.0
+                },
+                "2": {
+                  "win": 0.0,
+                  "place2": 0.0,
+                  "place3": 0.0
+                },
+                "3": {
+                  "win": 0.0,
+                  "place2": 0.0,
+                  "place3": 0.0
+                },
+                "4": {
+                  "win": 0.0,
+                  "place2": 0.0,
+                  "place3": 0.0
+                },
+                "5": {
+                  "win": 0.0,
+                  "place2": 0.0,
+                  "place3": 0.0
+                },
+                "6": {
+                  "win": 0.0,
+                  "place2": 0.0,
+                  "place3": 0.0
+                }
+              },
+              "st_avg": 0.18,
+              "tenji_time": null,
+              "tenji_st": null,
+              "recent_results": [],
+              "style": "差し",
+              "local_rate": 0.0,
+              "flying": 0,
+              "mae_zuke": false
+            },
+            {
+              "lane": 6,
+              "name": "5018\n                            /A1竹下　　大樹福岡/福岡27歳/54.4kg",
               "no": "",
               "rank": "B1",
               "branch": "",
@@ -99281,7 +98690,7 @@
           "racers": [
             {
               "lane": 1,
-              "name": "5229\n                            /A2吉川　　晴人滋賀/滋賀23歳/55.3kg",
+              "name": "5229\n                            /A2吉川　　晴人滋賀/滋賀23歳/54.3kg",
               "no": "3R",
               "rank": "B1",
               "branch": "",
@@ -99399,7 +98808,7 @@
             },
             {
               "lane": 3,
-              "name": "5223\n                            /B1森清　　友翔福岡/福岡25歳/53.9kg",
+              "name": "5223\n                            /B1森清　　友翔福岡/福岡25歳/53.7kg",
               "no": "7R",
               "rank": "B1",
               "branch": "",
@@ -99458,7 +98867,7 @@
             },
             {
               "lane": 4,
-              "name": "5235\n                            /B2岩田　　　凌大阪/和歌山27歳/54.6kg",
+              "name": "5235\n                            /B2岩田　　　凌大阪/和歌山27歳/53.3kg",
               "no": "4R",
               "rank": "B1",
               "branch": "",
@@ -99517,7 +98926,7 @@
             },
             {
               "lane": 5,
-              "name": "5196\n                            /A1鰐部　太空海愛知/愛知25歳/53.9kg",
+              "name": "5196\n                            /A1鰐部　太空海愛知/愛知25歳/53.4kg",
               "no": "5R",
               "rank": "B1",
               "branch": "",
@@ -99576,7 +98985,7 @@
             },
             {
               "lane": 6,
-              "name": "5234\n                            /A1塚越　　海斗群馬/群馬28歳/53.3kg",
+              "name": "5234\n                            /A1塚越　　海斗群馬/群馬28歳/52.8kg",
               "no": "6R",
               "rank": "B1",
               "branch": "",
@@ -99643,7 +99052,7 @@
           "racers": [
             {
               "lane": 1,
-              "name": "5142\n                            /A1常住　　　蓮佐賀/佐賀25歳/50.5kg",
+              "name": "5142\n                            /A1常住　　　蓮佐賀/佐賀25歳/51.0kg",
               "no": "8R",
               "rank": "B1",
               "branch": "",
@@ -99702,7 +99111,7 @@
             },
             {
               "lane": 2,
-              "name": "5330\n                            /A2安河内鈴之介福岡/福岡23歳/52.2kg",
+              "name": "5330\n                            /A2安河内鈴之介福岡/福岡23歳/52.3kg",
               "no": "5R",
               "rank": "B1",
               "branch": "",
@@ -99761,7 +99170,7 @@
             },
             {
               "lane": 3,
-              "name": "5009\n                            /A2大賀　龍之介福岡/福岡29歳/55.1kg",
+              "name": "5009\n                            /A2大賀　龍之介福岡/福岡29歳/54.2kg",
               "no": "1R",
               "rank": "B1",
               "branch": "",
@@ -99879,7 +99288,66 @@
             },
             {
               "lane": 5,
-              "name": "5034\n                            /A1若林　　義人静岡/静岡28歳/55.8kg",
+              "name": "１",
+              "no": "",
+              "rank": "B1",
+              "branch": "",
+              "motor_no": 0,
+              "motor_2rate": 0.0,
+              "boat_no": 0,
+              "boat_2rate": 0.0,
+              "course_stats": {
+                "1": 0.0,
+                "2": 0.0,
+                "3": 0.0,
+                "4": 0.0,
+                "5": 0.0,
+                "6": 0.0
+              },
+              "course_detail": {
+                "1": {
+                  "win": 0.0,
+                  "place2": 0.0,
+                  "place3": 0.0
+                },
+                "2": {
+                  "win": 0.0,
+                  "place2": 0.0,
+                  "place3": 0.0
+                },
+                "3": {
+                  "win": 0.0,
+                  "place2": 0.0,
+                  "place3": 0.0
+                },
+                "4": {
+                  "win": 0.0,
+                  "place2": 0.0,
+                  "place3": 0.0
+                },
+                "5": {
+                  "win": 0.0,
+                  "place2": 0.0,
+                  "place3": 0.0
+                },
+                "6": {
+                  "win": 0.0,
+                  "place2": 0.0,
+                  "place3": 0.0
+                }
+              },
+              "st_avg": 0.18,
+              "tenji_time": null,
+              "tenji_st": null,
+              "recent_results": [],
+              "style": "差し",
+              "local_rate": 0.0,
+              "flying": 0,
+              "mae_zuke": false
+            },
+            {
+              "lane": 5,
+              "name": "5034\n                            /A1若林　　義人静岡/静岡28歳/54.6kg",
               "no": "4R",
               "rank": "B1",
               "branch": "",
@@ -99938,7 +99406,66 @@
             },
             {
               "lane": 6,
-              "name": "5141\n                            /A1大澤　　風葵群馬/群馬25歳/51.0kg",
+              "name": "1",
+              "no": "",
+              "rank": "B1",
+              "branch": "",
+              "motor_no": 0,
+              "motor_2rate": 0.0,
+              "boat_no": 0,
+              "boat_2rate": 0.0,
+              "course_stats": {
+                "1": 0.0,
+                "2": 0.0,
+                "3": 0.0,
+                "4": 0.0,
+                "5": 0.0,
+                "6": 0.0
+              },
+              "course_detail": {
+                "1": {
+                  "win": 0.0,
+                  "place2": 0.0,
+                  "place3": 0.0
+                },
+                "2": {
+                  "win": 0.0,
+                  "place2": 0.0,
+                  "place3": 0.0
+                },
+                "3": {
+                  "win": 0.0,
+                  "place2": 0.0,
+                  "place3": 0.0
+                },
+                "4": {
+                  "win": 0.0,
+                  "place2": 0.0,
+                  "place3": 0.0
+                },
+                "5": {
+                  "win": 0.0,
+                  "place2": 0.0,
+                  "place3": 0.0
+                },
+                "6": {
+                  "win": 0.0,
+                  "place2": 0.0,
+                  "place3": 0.0
+                }
+              },
+              "st_avg": 0.18,
+              "tenji_time": null,
+              "tenji_st": null,
+              "recent_results": [],
+              "style": "差し",
+              "local_rate": 0.0,
+              "flying": 0,
+              "mae_zuke": false
+            },
+            {
+              "lane": 6,
+              "name": "5141\n                            /A1大澤　　風葵群馬/群馬25歳/51.5kg",
               "no": "6R",
               "rank": "B1",
               "branch": "",
